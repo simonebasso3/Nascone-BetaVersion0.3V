@@ -1,0 +1,128 @@
+﻿using System;
+using System.Data;
+using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
+
+
+namespace WinFormsApp1
+{
+    public partial class Form1 : Form
+    {
+        private readonly string connString = "Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=\"C:\\Users\\tadev\\OneDrive\\Desktop\\Progetto-NasoV0.2 (1)\\Progetto-NasoV0.1\\Database\\DataBaseNas.mdf\";Integrated Security=True;Connect Timeout=30";
+        
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            
+            cboFiltro.Items.AddRange(new string[] { "Tempo reale", "Settimana" });
+            cboFiltro.SelectedIndex = 0;
+
+            
+            CaricaDispositivi();
+
+            
+            timerAggiornamento.Interval = 3000;
+            timerAggiornamento.Start();
+
+            cboFiltro.SelectedIndexChanged += (s, ev) => CaricaLetture();
+            cboDispositivo.SelectedIndexChanged += (s, ev) => CaricaLetture();
+
+        }
+
+        private void CaricaDispositivi()
+        {
+            using var conn = new SqlConnection(connString);
+            conn.Open();
+
+            string sql = @"SELECT d.Id, d.Nome, d.Posizione, d.Latitudine, d.Longitudine, 
+                          u.Nome + ' ' + u.Cognome AS Utente, d.DataCreazione
+                   FROM Dispositivi d
+                   JOIN Utenti u ON d.IdUtente = u.Id";
+
+            using var adapter = new SqlDataAdapter(sql, conn);
+            var table = new DataTable();
+            adapter.Fill(table);
+
+            dgvDispositivi.DataSource = table;
+
+            // Aggiorna anche il ComboBox nella tab Letture
+            var cboTable = new DataTable();
+            new SqlDataAdapter("SELECT Id, Nome FROM Dispositivi", conn).Fill(cboTable);
+            cboDispositivo.DisplayMember = "Nome";
+            cboDispositivo.ValueMember = "Id";
+            cboDispositivo.DataSource = cboTable;
+        }
+
+        private void CaricaLetture()
+        {
+            if (cboDispositivo.SelectedValue == null) return;
+
+            string idDispositivo = cboDispositivo.SelectedValue.ToString();
+
+            string filtroSql = cboFiltro.SelectedIndex == 0
+                ? "AND l.Timestamp >= DATEADD(MINUTE, -5, GETDATE())"
+                : "AND l.Timestamp >= DATEADD(DAY, -7, GETDATE())";
+
+            string sql = $@"SELECT 
+                l.Timestamp,
+                d.Nome AS Dispositivo,
+                t.Nome AS Sensore,
+                t.Unita,
+                l.Valore
+            FROM Letture l
+            JOIN Sensori s  ON l.IdSensore     = s.Id
+            JOIN Dispositivi d ON s.IdDispositivo = d.Id
+            JOIN TipiSensore t ON s.IdTipoSensore = t.Id
+            WHERE d.Id = @idDispositivo
+            {filtroSql}
+            ORDER BY l.Timestamp DESC";
+
+            using var conn = new SqlConnection(connString);
+            conn.Open();
+
+            using var adapter = new SqlDataAdapter(sql, conn);
+            adapter.SelectCommand.Parameters.AddWithValue("@idDispositivo", idDispositivo);
+
+            var table = new DataTable();
+            adapter.Fill(table);
+
+            dgvLetture.DataSource = table;
+        }
+
+        private void timerAggiornamento_Tick(object sender, EventArgs e)
+        {
+            CaricaLetture();
+        }
+        private void btnAggiungi_Click(object sender, EventArgs e)
+        {
+            // Apre form per aggiungere dispositivo
+            var form = new FormAggiungiDispositivo(connString);
+            if (form.ShowDialog() == DialogResult.OK)
+                CaricaDispositivi();
+        }
+
+        private void btnElimina_Click(object sender, EventArgs e)
+        {
+            if (dgvDispositivi.SelectedRows.Count == 0) return;
+
+            string id = dgvDispositivi.SelectedRows[0].Cells["Id"].Value.ToString();
+
+            if (MessageBox.Show("Sei sicuro?", "Elimina", MessageBoxButtons.YesNo) == DialogResult.Yes)
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                using var cmd = new SqlCommand("DELETE FROM Dispositivi WHERE Id = @id", conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.ExecuteNonQuery();
+                CaricaDispositivi();
+            }
+        }
+
+
+
+    }
+}

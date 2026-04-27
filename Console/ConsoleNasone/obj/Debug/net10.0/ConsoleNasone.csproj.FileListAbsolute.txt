@@ -1,0 +1,244 @@
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.exe
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.deps.json
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.runtimeconfig.json
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.AssemblyReference.cache
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfoInputs.cache
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfo.cs
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.CoreCompileInputs.cache
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.sourcelink.json
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleN.83995B33.Up2Date
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\refint\ConsoleNasone.dll
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.genruntimeconfig.cache
+C:\Users\bassos\Documents\GitHub\Progetto Naso\Console\ConsoleNasone\obj\Debug\net10.0\ref\ConsoleNasone.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.exe
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.deps.json
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.runtimeconfig.json
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.AssemblyReference.cache
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfoInputs.cache
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfo.cs
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.CoreCompileInputs.cache
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.sourcelink.json
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleN.83995B33.Up2Date
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\refint\ConsoleNasone.dll
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.genruntimeconfig.cache
+C:\Users\tadevosyand\Desktop\Progetto_Naso\Progetto-Naso\Console\ConsoleNasone\obj\Debug\net10.0\ref\ConsoleNasone.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.exe
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.deps.json
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.runtimeconfig.json
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.AssemblyReference.cache
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfoInputs.cache
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfo.cs
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.CoreCompileInputs.cache
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.sourcelink.json
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleN.83995B33.Up2Date
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\refint\ConsoleNasone.dll
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.genruntimeconfig.cache
+C:\Users\tadev\OneDrive\Desktop\Progetto-NasoV0.2 (1)\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ref\ConsoleNasone.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.exe
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.deps.json
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.runtimeconfig.json
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\MQTTnet.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.AssemblyReference.cache
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfoInputs.cache
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.AssemblyInfo.cs
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.csproj.CoreCompileInputs.cache
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.sourcelink.json
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleN.83995B33.Up2Date
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\refint\ConsoleNasone.dll
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.pdb
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ConsoleNasone.genruntimeconfig.cache
+C:\Users\bassos\Downloads\Progetto-NasoV0.1-20260427T110820Z-3-001\Progetto-NasoV0.1\Console\ConsoleNasone\obj\Debug\net10.0\ref\ConsoleNasone.dll

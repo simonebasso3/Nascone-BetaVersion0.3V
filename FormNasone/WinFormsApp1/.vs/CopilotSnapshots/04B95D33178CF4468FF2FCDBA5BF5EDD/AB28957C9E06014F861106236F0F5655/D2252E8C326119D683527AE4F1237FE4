@@ -1,0 +1,340 @@
+﻿using System;
+using System.Data;
+using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
+
+
+namespace WinFormsApp1
+{
+    public partial class Form1 : Form
+    {
+        private readonly string connString = "Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=\"C:\\Users\\tadev\\OneDrive\\Desktop\\Progetto-NasoV0.2 (1)\\Progetto-NasoV0.1\\Database\\DataBaseNas.mdf\";Integrated Security=True;Connect Timeout=30";
+        private readonly Random _rnd = new Random();
+        
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            
+            cboFiltro.Items.AddRange(new string[] { "Tempo reale", "Settimana" });
+            cboFiltro.SelectedIndex = 0;
+
+            try
+            {
+                CaricaUtenti();
+                CaricaDispositivi();
+                CaricaTipiSensore();
+                CaricaSensori();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore durante il caricamento iniziale: " + ex.Message);
+            }
+
+            
+            timerAggiornamento.Interval = 3000;
+            timerAggiornamento.Start();
+
+            cboFiltro.SelectedIndexChanged += (s, ev) => CaricaLetture();
+            cboDispositivo.SelectedIndexChanged += (s, ev) => CaricaLetture();
+
+        }
+
+        private string GeneraId(string prefix)
+        {
+            int n = _rnd.Next(100, 1000);
+            return prefix + n.ToString();
+        }
+
+        private void CaricaDispositivi()
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+
+                string sql = @"SELECT d.Id, d.Nome, d.Posizione, d.Latitudine, d.Longitudine, 
+                          u.Nome + ' ' + u.Cognome AS Utente, d.DataCreazione
+                   FROM Dispositivi d
+                   LEFT JOIN Utenti u ON d.IdUtente = u.Id";
+
+                using var adapter = new SqlDataAdapter(sql, conn);
+                var table = new DataTable();
+                adapter.Fill(table);
+
+                dgvDispositivi.DataSource = table;
+
+                // Aggiorna anche il ComboBox nella tab Letture
+                var cboTable = new DataTable();
+                new SqlDataAdapter("SELECT Id, Nome FROM Dispositivi", conn).Fill(cboTable);
+                cboDispositivo.DisplayMember = "Nome";
+                cboDispositivo.ValueMember = "Id";
+                cboDispositivo.DataSource = cboTable;
+
+                // Popola anche il ComboBox per la creazione di dispositivi (Utenti)
+                var usersTable = new DataTable();
+                new SqlDataAdapter("SELECT Id, Nome + ' ' + Cognome AS Nome FROM Utenti", conn).Fill(usersTable);
+                cboDispUtente.DisplayMember = "Nome";
+                cboDispUtente.ValueMember = "Id";
+                cboDispUtente.DataSource = usersTable;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore CaricaDispositivi: " + ex.Message);
+            }
+        }
+
+        private void CaricaUtenti()
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                var table = new DataTable();
+                new SqlDataAdapter("SELECT Id, Nome, Cognome, Email, DataCreazione FROM Utenti", conn).Fill(table);
+                dgvUtenti.DataSource = table;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore CaricaUtenti: " + ex.Message);
+            }
+        }
+
+        private void CaricaTipiSensore()
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                var table = new DataTable();
+                new SqlDataAdapter("SELECT Id, Nome, Unita, Descrizione FROM TipiSensore", conn).Fill(table);
+                cboTipoSensore.DisplayMember = "Nome";
+                cboTipoSensore.ValueMember = "Id";
+                cboTipoSensore.DataSource = table;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore CaricaTipiSensore: " + ex.Message);
+            }
+        }
+
+        private void CaricaSensori()
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                string sql = @"SELECT s.Id, d.Nome AS Dispositivo, t.Nome AS TipoSensore, t.Unita, s.DataAggiunta
+                               FROM Sensori s
+                               LEFT JOIN Dispositivi d ON s.IdDispositivo = d.Id
+                               LEFT JOIN TipiSensore t ON s.IdTipoSensore = t.Id";
+                var table = new DataTable();
+                new SqlDataAdapter(sql, conn).Fill(table);
+                dgvSensori.DataSource = table;
+
+                var cboTable = new DataTable();
+                new SqlDataAdapter("SELECT Id, Nome FROM Dispositivi", conn).Fill(cboTable);
+                cboSensoriDispositivo.DisplayMember = "Nome";
+                cboSensoriDispositivo.ValueMember = "Id";
+                cboSensoriDispositivo.DataSource = cboTable;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore CaricaSensori: " + ex.Message);
+            }
+        }
+
+        private void CaricaLetture()
+        {
+            if (cboDispositivo.SelectedValue == null) return;
+
+            string idDispositivo = cboDispositivo.SelectedValue.ToString();
+
+            string filtroSql = cboFiltro.SelectedIndex == 0
+                ? "AND l.Timestamp >= DATEADD(MINUTE, -5, GETDATE())"
+                : "AND l.Timestamp >= DATEADD(DAY, -7, GETDATE())";
+
+            string sql = $@"SELECT 
+                l.Timestamp,
+                d.Nome AS Dispositivo,
+                t.Nome AS Sensore,
+                t.Unita,
+                l.Valore
+            FROM Letture l
+            JOIN Sensori s  ON l.IdSensore     = s.Id
+            JOIN Dispositivi d ON s.IdDispositivo = d.Id
+            JOIN TipiSensore t ON s.IdTipoSensore = t.Id
+            WHERE d.Id = @idDispositivo
+            {filtroSql}
+            ORDER BY l.Timestamp DESC";
+
+            using var conn = new SqlConnection(connString);
+            conn.Open();
+
+            using var adapter = new SqlDataAdapter(sql, conn);
+            adapter.SelectCommand.Parameters.AddWithValue("@idDispositivo", idDispositivo);
+
+            var table = new DataTable();
+            adapter.Fill(table);
+
+            dgvLetture.DataSource = table;
+        }
+
+        private void timerAggiornamento_Tick(object sender, EventArgs e)
+        {
+            CaricaLetture();
+        }
+        private void btnSaveDispositivo_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                var id = GeneraId("MAC");
+                using var cmd = new SqlCommand("INSERT INTO Dispositivi(Id, Nome, Posizione, IdUtente, DataCreazione) VALUES(@id,@nome,@pos,@utente,GETDATE())", conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.Parameters.AddWithValue("@nome", txtDispNome.Text);
+                cmd.Parameters.AddWithValue("@pos", txtDispPosizione.Text);
+                cmd.Parameters.AddWithValue("@utente", cboDispUtente.SelectedValue ?? (object)DBNull.Value);
+                cmd.ExecuteNonQuery();
+                CaricaDispositivi();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore Salva Dispositivo: " + ex.Message);
+            }
+        }
+
+        private void btnElimina_Click(object sender, EventArgs e)
+        {
+            if (dgvDispositivi.SelectedRows.Count == 0) return;
+
+            string id = dgvDispositivi.SelectedRows[0].Cells["Id"].Value.ToString();
+
+            if (MessageBox.Show("Sei sicuro?", "Elimina", MessageBoxButtons.YesNo) == DialogResult.Yes)
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                using var cmd = new SqlCommand("DELETE FROM Dispositivi WHERE Id = @id", conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.ExecuteNonQuery();
+                CaricaDispositivi();
+            }
+        }
+
+        private void dgvDispositivi_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0) return;
+            var row = dgvDispositivi.Rows[e.RowIndex];
+            txtDispNome.Text = row.Cells["Nome"].Value?.ToString();
+            txtDispPosizione.Text = row.Cells["Posizione"].Value?.ToString();
+        }
+
+        private void dgvUtenti_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0) return;
+            var row = dgvUtenti.Rows[e.RowIndex];
+            txtUtenteNome.Text = row.Cells["Nome"].Value?.ToString();
+            txtUtenteCognome.Text = row.Cells["Cognome"].Value?.ToString();
+            txtUtenteEmail.Text = row.Cells["Email"].Value?.ToString();
+        }
+
+        private void dgvSensori_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // no-op for now
+        }
+
+        private void btnSaveUtente_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                var id = GeneraId("UTE");
+                using var cmd = new SqlCommand("INSERT INTO Utenti(Id, Nome, Cognome, Email, DataCreazione) VALUES(@id,@nome,@cognome,@mail,GETDATE())", conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.Parameters.AddWithValue("@nome", txtUtenteNome.Text);
+                cmd.Parameters.AddWithValue("@cognome", txtUtenteCognome.Text);
+                cmd.Parameters.AddWithValue("@mail", txtUtenteEmail.Text);
+                cmd.ExecuteNonQuery();
+                CaricaUtenti();
+                CaricaDispositivi();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore Salva Utente: " + ex.Message);
+            }
+        }
+
+        private void btnDelUtente_Click(object sender, EventArgs e)
+        {
+            if (dgvUtenti.SelectedRows.Count == 0) return;
+            var id = dgvUtenti.SelectedRows[0].Cells["Id"].Value.ToString();
+            if (MessageBox.Show("Sei sicuro?", "Elimina", MessageBoxButtons.YesNo) == DialogResult.Yes)
+            {
+                try
+                {
+                    using var conn = new SqlConnection(connString);
+                    conn.Open();
+                    using var cmd = new SqlCommand("DELETE FROM Utenti WHERE Id = @id", conn);
+                    cmd.Parameters.AddWithValue("@id", id);
+                    cmd.ExecuteNonQuery();
+                    CaricaUtenti();
+                    CaricaDispositivi();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Errore elimina utente: " + ex.Message);
+                }
+            }
+        }
+
+        private void btnSaveSensore_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using var conn = new SqlConnection(connString);
+                conn.Open();
+                var id = GeneraId("SEN");
+                using var cmd = new SqlCommand("INSERT INTO Sensori(Id, IdDispositivo, IdTipoSensore, DataAggiunta) VALUES(@id,@disp,@tipo,GETDATE())", conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.Parameters.AddWithValue("@disp", cboSensoriDispositivo.SelectedValue ?? (object)DBNull.Value);
+                cmd.Parameters.AddWithValue("@tipo", cboTipoSensore.SelectedValue ?? (object)DBNull.Value);
+                cmd.ExecuteNonQuery();
+                CaricaSensori();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Errore Salva Sensore: " + ex.Message);
+            }
+        }
+
+        private void btnDelSensore_Click(object sender, EventArgs e)
+        {
+            if (dgvSensori.SelectedRows.Count == 0) return;
+            var id = dgvSensori.SelectedRows[0].Cells["Id"].Value.ToString();
+            if (MessageBox.Show("Sei sicuro?", "Elimina", MessageBoxButtons.YesNo) == DialogResult.Yes)
+            {
+                try
+                {
+                    using var conn = new SqlConnection(connString);
+                    conn.Open();
+                    using var cmd = new SqlCommand("DELETE FROM Sensori WHERE Id = @id", conn);
+                    cmd.Parameters.AddWithValue("@id", id);
+                    cmd.ExecuteNonQuery();
+                    CaricaSensori();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Errore elimina sensore: " + ex.Message);
+                }
+            }
+        }
+
+
+
+    }
+}

@@ -1,0 +1,381 @@
+﻿namespace WinFormsApp1
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            components = new System.ComponentModel.Container();
+            tabControl1 = new TabControl();
+            letture = new TabPage();
+            dgvLetture = new DataGridView();
+            cboFiltro = new ComboBox();
+            cboDispositivo = new ComboBox();
+            dispositivi = new TabPage();
+            btnElimina = new Button();
+            btnAggiungi = new Button();
+            dgvDispositivi = new DataGridView();
+            utenti = new TabPage();
+            sensori = new TabPage();
+            timerAggiornamento = new System.Windows.Forms.Timer(components);
+            tabControl1.SuspendLayout();
+            letture.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvLetture).BeginInit();
+            dispositivi.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvDispositivi).BeginInit();
+            SuspendLayout();
+            // 
+            // tabControl1
+            // 
+            tabControl1.Controls.Add(letture);
+            tabControl1.Controls.Add(dispositivi);
+            tabControl1.Controls.Add(utenti);
+            tabControl1.Controls.Add(sensori);
+            tabControl1.Location = new Point(14, 16);
+            tabControl1.Margin = new Padding(3, 4, 3, 4);
+            tabControl1.Name = "tabControl1";
+            tabControl1.SelectedIndex = 0;
+            tabControl1.Size = new Size(887, 568);
+            tabControl1.TabIndex = 0;
+            // 
+            // letture
+            // 
+            letture.Controls.Add(dgvLetture);
+            letture.Controls.Add(cboFiltro);
+            letture.Controls.Add(cboDispositivo);
+            letture.Location = new Point(4, 29);
+            letture.Margin = new Padding(3, 4, 3, 4);
+            letture.Name = "letture";
+            letture.Padding = new Padding(3, 4, 3, 4);
+            letture.Size = new Size(879, 535);
+            letture.TabIndex = 0;
+            letture.Text = "Letture";
+            letture.UseVisualStyleBackColor = true;
+            // 
+            // dgvLetture
+            // 
+            dgvLetture.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvLetture.Location = new Point(7, 47);
+            dgvLetture.Margin = new Padding(3, 4, 3, 4);
+            dgvLetture.Name = "dgvLetture";
+            dgvLetture.RowHeadersWidth = 51;
+            dgvLetture.Size = new Size(864, 476);
+            dgvLetture.TabIndex = 2;
+            dgvLetture.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvLetture.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            // 
+            // cboFiltro
+            // 
+            cboFiltro.FormattingEnabled = true;
+            cboFiltro.Location = new Point(222, 8);
+            cboFiltro.Margin = new Padding(3, 4, 3, 4);
+            cboFiltro.Name = "cboFiltro";
+            cboFiltro.Size = new Size(187, 28);
+            cboFiltro.TabIndex = 1;
+            // 
+            // cboDispositivo
+            // 
+            cboDispositivo.FormattingEnabled = true;
+            cboDispositivo.Location = new Point(7, 8);
+            cboDispositivo.Margin = new Padding(3, 4, 3, 4);
+            cboDispositivo.Name = "cboDispositivo";
+            cboDispositivo.Size = new Size(207, 28);
+            cboDispositivo.TabIndex = 0;
+            // 
+            // dispositivi
+            // 
+            dispositivi.Controls.Add(btnEliminaDispositivo);
+            dispositivi.Controls.Add(btnAggiungi);
+            dispositivi.Controls.Add(dgvDispositivi);
+            dispositivi.Controls.Add(txtNomeDispositivo);
+            dispositivi.Controls.Add(txtPosizione);
+            dispositivi.Controls.Add(cboUtenteDispositivo);
+            dispositivi.Controls.Add(btnSalvaDispositivo);
+            dispositivi.Location = new Point(4, 29);
+            dispositivi.Margin = new Padding(3, 4, 3, 4);
+            dispositivi.Name = "dispositivi";
+            dispositivi.Padding = new Padding(3, 4, 3, 4);
+            dispositivi.Size = new Size(879, 535);
+            dispositivi.TabIndex = 1;
+            dispositivi.Text = "Dispositivi";
+            dispositivi.UseVisualStyleBackColor = true;
+            // 
+            // btnElimina
+            // 
+            btnEliminaDispositivo.Location = new Point(127, 11);
+            btnEliminaDispositivo.Name = "btnEliminaDispositivo";
+            btnEliminaDispositivo.Size = new Size(115, 29);
+            btnEliminaDispositivo.TabIndex = 2;
+            btnEliminaDispositivo.Text = "Elimina";
+            btnEliminaDispositivo.UseVisualStyleBackColor = true;
+            btnEliminaDispositivo.Click += btnEliminaDispositivo_Click;
+            // 
+            // btnAggiungi
+            // 
+            btnAggiungi.Location = new Point(6, 11);
+            btnAggiungi.Name = "btnAggiungi";
+            btnAggiungi.Size = new Size(115, 29);
+            btnAggiungi.TabIndex = 1;
+            btnAggiungi.Text = "Nuovo";
+            btnAggiungi.UseVisualStyleBackColor = true;
+            btnAggiungi.Click += (s, e) =>
+            {
+                // clear inputs for new device
+                txtNomeDispositivo.Text = "";
+                txtPosizione.Text = "";
+                cboUtenteDispositivo.SelectedIndex = -1;
+            };
+            // 
+            // dgvDispositivi
+            // 
+            dgvDispositivi.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvDispositivi.Location = new Point(6, 88);
+            dgvDispositivi.Name = "dgvDispositivi";
+            dgvDispositivi.RowHeadersWidth = 51;
+            dgvDispositivi.Size = new Size(867, 440);
+            dgvDispositivi.TabIndex = 0;
+            dgvDispositivi.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvDispositivi.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvDispositivi.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvDispositivi.MultiSelect = false;
+            dgvDispositivi.ReadOnly = true;
+            dgvDispositivi.CellClick += dgvDispositivi_CellClick;
+
+            // txtNomeDispositivo
+            // 
+            txtNomeDispositivo = new TextBox();
+            txtNomeDispositivo.Location = new Point(240, 12);
+            txtNomeDispositivo.Size = new Size(180, 27);
+            txtNomeDispositivo.Name = "txtNomeDispositivo";
+            txtNomeDispositivo.PlaceholderText = "Nome";
+            // txtDispPosizione
+            // 
+            txtPosizione = new TextBox();
+            txtPosizione.Location = new Point(428, 12);
+            txtPosizione.Size = new Size(180, 27);
+            txtPosizione.Name = "txtPosizione";
+            txtPosizione.PlaceholderText = "Posizione";
+            // cboDispUtente
+            // 
+            cboUtenteDispositivo = new ComboBox();
+            cboUtenteDispositivo.Location = new Point(616, 12);
+            cboUtenteDispositivo.Size = new Size(180, 28);
+            cboUtenteDispositivo.Name = "cboUtenteDispositivo";
+            // btnSaveDispositivo
+            // 
+            btnSalvaDispositivo = new Button();
+            btnSalvaDispositivo.Location = new Point(804, 11);
+            btnSalvaDispositivo.Size = new Size(69, 29);
+            btnSalvaDispositivo.Name = "btnSalvaDispositivo";
+            btnSalvaDispositivo.Text = "Salva";
+            btnSalvaDispositivo.UseVisualStyleBackColor = true;
+            btnSalvaDispositivo.Click += btnSalvaDispositivo_Click;
+            // 
+            // utenti
+            // 
+            utenti.Controls.Add(dgvUtenti);
+            utenti.Controls.Add(txtUtenteNome);
+            utenti.Controls.Add(txtUtenteCognome);
+            utenti.Controls.Add(txtUtenteEmail);
+            utenti.Controls.Add(btnSaveUtente);
+            utenti.Controls.Add(btnDelUtente);
+            utenti.Location = new Point(4, 29);
+            utenti.Margin = new Padding(3, 4, 3, 4);
+            utenti.Name = "utenti";
+            utenti.Padding = new Padding(3, 4, 3, 4);
+            utenti.Size = new Size(879, 535);
+            utenti.TabIndex = 2;
+            utenti.Text = "Utenti";
+            utenti.UseVisualStyleBackColor = true;
+
+            // dgvUtenti
+            // 
+            dgvUtenti = new DataGridView();
+            dgvUtenti.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvUtenti.Location = new Point(6, 88);
+            dgvUtenti.Name = "dgvUtenti";
+            dgvUtenti.RowHeadersWidth = 51;
+            dgvUtenti.Size = new Size(867, 440);
+            dgvUtenti.TabIndex = 0;
+            dgvUtenti.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvUtenti.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvUtenti.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvUtenti.MultiSelect = false;
+            dgvUtenti.ReadOnly = true;
+            dgvUtenti.CellClick += dgvUtenti_CellClick;
+
+            // txtUtenteNome
+            // 
+            txtUtenteNome = new TextBox();
+            txtUtenteNome.Location = new Point(6, 12);
+            txtUtenteNome.Size = new Size(180, 27);
+            txtUtenteNome.Name = "txtUtenteNome";
+            txtUtenteNome.PlaceholderText = "Nome";
+            // txtUtenteCognome
+            // 
+            txtUtenteCognome = new TextBox();
+            txtUtenteCognome.Location = new Point(192, 12);
+            txtUtenteCognome.Size = new Size(180, 27);
+            txtUtenteCognome.Name = "txtUtenteCognome";
+            txtUtenteCognome.PlaceholderText = "Cognome";
+            // txtUtenteEmail
+            // 
+            txtUtenteEmail = new TextBox();
+            txtUtenteEmail.Location = new Point(378, 12);
+            txtUtenteEmail.Size = new Size(260, 27);
+            txtUtenteEmail.Name = "txtUtenteEmail";
+            txtUtenteEmail.PlaceholderText = "Email";
+            // btnSaveUtente
+            // 
+            btnSaveUtente = new Button();
+            btnSaveUtente.Location = new Point(644, 11);
+            btnSaveUtente.Size = new Size(115, 29);
+            btnSaveUtente.Name = "btnSaveUtente";
+            btnSaveUtente.Text = "Salva";
+            btnSaveUtente.UseVisualStyleBackColor = true;
+            btnSaveUtente.Click += btnSaveUtente_Click;
+            // btnDelUtente
+            // 
+            btnDelUtente = new Button();
+            btnDelUtente.Location = new Point(765, 11);
+            btnDelUtente.Size = new Size(108, 29);
+            btnDelUtente.Name = "btnDelUtente";
+            btnDelUtente.Text = "Elimina";
+            btnDelUtente.UseVisualStyleBackColor = true;
+            btnDelUtente.Click += btnDelUtente_Click;
+            // 
+            // sensori
+            // 
+            sensori.Controls.Add(dgvSensori);
+            sensori.Controls.Add(cboSensoriDispositivo);
+            sensori.Controls.Add(cboTipoSensore);
+            sensori.Controls.Add(btnSaveSensore);
+            sensori.Controls.Add(btnDelSensore);
+            sensori.Location = new Point(4, 29);
+            sensori.Margin = new Padding(3, 4, 3, 4);
+            sensori.Name = "sensori";
+            sensori.Padding = new Padding(3, 4, 3, 4);
+            sensori.Size = new Size(879, 535);
+            sensori.TabIndex = 3;
+            sensori.Text = "Sensori";
+            sensori.UseVisualStyleBackColor = true;
+
+            // dgvSensori
+            // 
+            dgvSensori = new DataGridView();
+            dgvSensori.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvSensori.Location = new Point(6, 88);
+            dgvSensori.Name = "dgvSensori";
+            dgvSensori.RowHeadersWidth = 51;
+            dgvSensori.Size = new Size(867, 440);
+            dgvSensori.TabIndex = 0;
+            dgvSensori.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvSensori.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvSensori.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvSensori.MultiSelect = false;
+            dgvSensori.ReadOnly = true;
+            dgvSensori.CellClick += dgvSensori_CellClick;
+
+            // cboSensoriDispositivo
+            // 
+            cboSensoriDispositivo = new ComboBox();
+            cboSensoriDispositivo.Location = new Point(6, 12);
+            cboSensoriDispositivo.Size = new Size(260, 28);
+            cboSensoriDispositivo.Name = "cboSensoriDispositivo";
+            // cboTipoSensore
+            // 
+            cboTipoSensore = new ComboBox();
+            cboTipoSensore.Location = new Point(272, 12);
+            cboTipoSensore.Size = new Size(260, 28);
+            cboTipoSensore.Name = "cboTipoSensore";
+            // btnSaveSensore
+            // 
+            btnSaveSensore = new Button();
+            btnSaveSensore.Location = new Point(538, 11);
+            btnSaveSensore.Size = new Size(115, 29);
+            btnSaveSensore.Name = "btnSaveSensore";
+            btnSaveSensore.Text = "Salva";
+            btnSaveSensore.UseVisualStyleBackColor = true;
+            btnSaveSensore.Click += btnSaveSensore_Click;
+            // btnDelSensore
+            // 
+            btnDelSensore = new Button();
+            btnDelSensore.Location = new Point(659, 11);
+            btnDelSensore.Size = new Size(108, 29);
+            btnDelSensore.Name = "btnDelSensore";
+            btnDelSensore.Text = "Elimina";
+            btnDelSensore.UseVisualStyleBackColor = true;
+            btnDelSensore.Click += btnDelSensore_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(914, 600);
+            Controls.Add(tabControl1);
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "Form1";
+            Text = "Form1";
+            Load += Form1_Load;
+            tabControl1.ResumeLayout(false);
+            letture.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvLetture).EndInit();
+            dispositivi.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvDispositivi).EndInit();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private TabControl tabControl1;
+        private TabPage letture;
+        private TabPage dispositivi;
+        private TabPage utenti;
+        private TabPage sensori;
+        private DataGridView dgvLetture;
+        private ComboBox cboFiltro;
+        private ComboBox cboDispositivo;
+        private System.Windows.Forms.Timer timerAggiornamento;
+        private Button btnEliminaDispositivo;
+        private Button btnAggiungi;
+        private DataGridView dgvDispositivi;
+        private TextBox txtNomeDispositivo;
+        private TextBox txtPosizione;
+        private ComboBox cboUtenteDispositivo;
+        private Button btnSalvaDispositivo;
+        private DataGridView dgvUtenti;
+        private TextBox txtUtenteNome;
+        private TextBox txtUtenteCognome;
+        private TextBox txtUtenteEmail;
+        private Button btnSaveUtente;
+        private Button btnDelUtente;
+        private DataGridView dgvSensori;
+        private ComboBox cboSensoriDispositivo;
+        private ComboBox cboTipoSensore;
+        private Button btnSaveSensore;
+        private Button btnDelSensore;
+    }
+}
